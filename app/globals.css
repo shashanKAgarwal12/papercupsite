@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@keyframes blinkBackground {
+  0%,
+  50% {
+    background-color: transparent;
+  }
+
+  25%,
+  75% {
+    background-color: #7c5841;
+  }
+}
+
+.blink-bg {
+  animation: blinkBackground 2s infinite;
+}
+
+@keyframes mixBlinkBackground {
+  0%,
+  to {
+    background-color: #051822;
+  }
+
+  50% {
+    background-color: #7c5841;
+  }
+}
+
+.mix-blink-bg {
+  animation: mixBlinkBackground 2s infinite;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}

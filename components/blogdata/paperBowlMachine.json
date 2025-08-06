@@ -1,0 +1,32 @@
+{
+  "paperBowlMachine": [
+    {
+      "name": "Rectangular Flat Bottom Bowl Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-rb500.webp&w=750&q=75"
+    },
+    {
+      "name": "Rectangular Bowl Forming Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-rbc.webp&w=750&q=75"
+    },
+    {
+      "name": "Paper Bowl Container Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-b3000.webp&w=750&q=75"
+    },
+    {
+      "name": "Paper Bowl Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-160b.webp&w=750&q=75"
+    },
+    {
+      "name": "Salad Bowl Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-sb1500.webp&w=750&q=75"
+    },
+    {
+      "name": "Popcorn Tub Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-bh220g.webp&w=750&q=75"
+    },
+    {
+      "name": "Popcorn Tub Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-bh220.webp&w=750&q=75"
+    }
+  ]
+}

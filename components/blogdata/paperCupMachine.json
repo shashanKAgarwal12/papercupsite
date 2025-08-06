@@ -1,0 +1,29 @@
+{
+  "paperCupMachine": [
+    {
+      "name": "Servo Paper Cup Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-160s.webp&w=750&q=75"
+    },
+    {
+      "name": "High Speed Paper Cup Forming Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-200.webp&w=750&q=75"
+    },
+
+    {
+      "name": "High Speed Automatic Paper Cup Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-d3500.webp&w=750&q=75"
+    },
+    {
+      "name": "High Speed Paper Cup Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-2200-d.webp&w=750&q=75"
+    },
+    {
+      "name": "Auto Feed High Speed Paper Cup Making Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-2010-t.webp&w=750&q=75"
+    },
+    {
+      "name": "Fully Automatic Paper Cup Maker Machine",
+      "image": "https://www.nesscoindia.com/_next/image?url=https%3A%2F%2Fassets.nesscoindia.com%2Fpublic%2Fassets%2Fhomepage%2Fmachine-images%2Fns-2020.webp&w=750&q=75"
+    }
+  ]
+}
